@@ -1,2 +1,0 @@
-# kookot
-eat my shoes
